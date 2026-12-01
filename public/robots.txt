@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://throbbing-water-9fc1.digitalsolutionsmagic.workers.dev/sitemap.xml
