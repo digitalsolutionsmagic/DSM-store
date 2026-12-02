@@ -2,9 +2,9 @@
    Update EXP when a link is renewed (keep in sync with the script at the bottom of public/index.html). */
 (function(){
   var EXP={
-"https://payaion.com/d/fFNQ1PLY3Yyk": "2026-12-07T06:43:00Z",
-"https://payaion.com/d/_h6LU3wdyZnG": "2026-12-07T06:47:00Z",
-"https://payaion.com/d/ZecHUMBMZeCs": "2026-12-07T06:51:00Z",
+"https://payaion.com/d/pEOaALT-9Mjo": "2026-12-30T05:57:28Z",
+"https://payaion.com/d/_scNvS26eouS": "2026-12-30T05:57:08Z",
+"https://payaion.com/d/g_0rIsBo9yZm": "2026-12-30T05:57:47Z",
 "https://payaion.com/m/dOYxSnIujENd": "2026-12-09T17:00:00Z",
 "https://payaion.com/m/wDE35mjpYBQF": "2026-12-09T17:00:00Z",
 "https://payaion.com/m/LwgpLw1ZVWU5": "2026-12-13T06:00:00Z",
