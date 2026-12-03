@@ -14,7 +14,8 @@
 "https://payaion.com/m/onoolzhFOCkL": "2026-12-30T06:26:13Z",
 "https://payaion.com/d/2_xwmrsNKi3S": "2026-12-30T06:25:54Z",
 "https://payaion.com/m/DpRVyUibeHfw": "2026-12-30T06:26:14Z",
-"https://payaion.com/d/xtaxuXwCR9H0": "2026-12-30T06:25:52Z"
+"https://payaion.com/d/xtaxuXwCR9H0": "2026-12-30T06:25:52Z",
+"https://payaion.com/d/eDboJfqkwphw": "2026-12-30T21:32:19Z"
 };
   var now=Date.now();
   document.querySelectorAll("a.btn-buy[href]").forEach(function(a){
