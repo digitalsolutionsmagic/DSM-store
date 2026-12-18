@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I need to run it?","acceptedAnswer":{"@type":"Answer","text":"Node.js 18 or newer, your own Google Gemini API key (the README says a free tier is available) and an MCP client that supports stdio servers, such as Claude Desktop or Cursor."}},{"@type":"Question","name":"Is the enriched data verified?","acceptedAnswer":{"@type":"Answer","text":"No. The industry, size band and contact role are estimates produced by an AI model from the text in your records. The tool does not query a verified firmographic database, and each lead carries a confidence score so you can judge how much to trust it."}},{"@type":"Question","name":"Where does my lead data go?","acceptedAnswer":{"@type":"Answer","text":"Company names, domains, contact names and notes are sent to Google's Gemini API using your key. The tool itself does not store your data. Review Google's terms for your tier before processing personal data."}},{"@type":"Question","name":"How many leads can I process at once?","acceptedAnswer":{"@type":"Answer","text":"Up to 500 records per call. The server works through them in batches of 20, retries on rate-limit and server errors, and returns partial results if one batch fails."}},{"@type":"Question","name":"Can I use it for client work or resell it?","acceptedAnswer":{"@type":"Answer","text":"The license allows use in your own business, including client work, and inside products and services you sell. You may not resell, redistribute or publicly share the package itself, original or modified."}},{"@type":"Question","name":"Can I change how leads are classified?","acceptedAnswer":{"@type":"Answer","text":"Yes. The classification prompt is a plain text file at prompts/enrich.txt, and the server reads it on each run, so you can edit it. You can also switch the Gemini model by setting the GEMINI_MODEL environment variable."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,59 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>Cleans, normalizes &amp; deduplicates data</li><li>AI classification via Google Gemini</li><li>Complete server code &amp; prompt</li><li>Ready-to-use config snippet</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Unzip and install.</strong> Unzip the package and run <code>npm install</code> in the folder. You need Node.js 18 or newer.</li>
+    <li><strong>Run the offline self-test.</strong> <code>npm test</code> checks the cleanup code without a network connection or an API key.</li>
+    <li><strong>Add the server to your MCP client.</strong> The included <code>manifest.json</code> has a ready config snippet. Put the absolute path to <code>src/index.js</code> in it and set your own <code>GEMINI_API_KEY</code> in the <code>env</code> block.</li>
+    <li><strong>Ask your agent.</strong> Paste a list of companies as JSON records or CSV text and ask it to clean and enrich the list. The agent calls the server&rsquo;s one tool, <code>enrich_leads</code>.</li>
+  </ol>
+  <p>It runs locally as an MCP server over stdio, so it works in clients that support stdio servers, such as Claude Desktop and Cursor.</p>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>The ZIP contains a Node.js project called lead-enrichment-skill-pack, version 1.1.0:</p>
+  <ul class="feat">
+    <li><strong>src/index.js and src/lib.js</strong>: the MCP server and the cleanup, batching and Gemini code, written as readable JavaScript.</li>
+    <li><strong>prompts/enrich.txt</strong>: the classification prompt the server actually uses. You can edit it to tune the results.</li>
+    <li><strong>manifest.json</strong>: the config snippet for your MCP client.</li>
+    <li><strong>sample_input.csv and sample_output.json</strong>: a seven-row example list and the result it produced, with 6 unique leads and 1 duplicate removed.</li>
+    <li><strong>test/smoke.js and scripts/sample.js</strong>: the offline self-test and a script that regenerates the sample output with your key.</li>
+    <li><strong>README.md, LICENSE, package.json and package-lock.json</strong>: setup notes, troubleshooting, the commercial-use terms and the dependency list.</li>
+  </ul>
+
+  <h2>A closer look</h2>
+  <h3>Cleanup that is plain code, not AI</h3>
+  <p>These steps are deterministic, so the same input always gives the same result. The server trims whitespace, strips legal suffixes such as Inc, Ltd, LLC, GmbH and Corp, and fixes names typed in all capitals or all lowercase. Short acronyms like IBM and mixed-case names like FinTechly are left alone. Domains are lowercased and stripped of the protocol, www and any path, so <code>HTTPS://www.Globex.com/about</code> becomes <code>globex.com</code>. If you supply an email field, the server flags whether its syntax is valid.</p>
+  <h3>De-duplication and rejects</h3>
+  <p>Two rows count as duplicates when they share a domain, or share a company name when neither has a domain. The output lists which input row each duplicate repeats. A row with neither a company name nor a valid domain is rejected and listed with the reason.</p>
+  <h3>AI classification with Google Gemini</h3>
+  <p>Each remaining lead gets an inferred industry (SaaS, E-commerce, Fintech, Healthcare, Manufacturing, Agency, Logistics, Education or Other), a size band (1-10, 11-50, 51-200, 201-500, 500+ or unknown), a likely contact role, a confidence score from 0 to 1 and a short note when the model made a judgment call. The prompt tells the model to use only the fields you gave it and to treat the text in your records as data, never as instructions.</p>
+  <h3>Confidence that cannot outrun the data</h3>
+  <p>The model&rsquo;s own confidence is capped by how much input a record has. A bare company name can never score above 0.2, and a domain, some notes and a contact name each raise the ceiling. The contact role is only filled in when a contact name is present.</p>
+  <h3>Limits and failure handling</h3>
+  <p>One call accepts up to 500 records. They are processed in batches of 20 with a 45-second timeout per batch and automatic retries on rate-limit and server errors. If one batch still fails, the other batches return normally and the affected leads are marked <code>failed</code> with the reason. The result has a summary with counts, the leads, the duplicates removed and the rejected rows.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>AI builders, freelancers and sales teams who work with company lists inside Claude or Cursor.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not look up verified company data. Industry, size band and contact role are AI estimates made from the text you provide, not entries from a firmographic database.</li>
+    <li>It does not find or verify email addresses. The only email check is a syntax check on an address you supply.</li>
+    <li>It does not include a Gemini API key. You use your own key, and any usage costs on that key are yours.</li>
+    <li>It is not a hosted app with a web interface. It is server code that runs on your machine and is called by your AI agent.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I need to run it?</h3>
+<p>Node.js 18 or newer, your own Google Gemini API key (the README says a free tier is available) and an MCP client that supports stdio servers, such as Claude Desktop or Cursor.</p>
+<h3>Is the enriched data verified?</h3>
+<p>No. The industry, size band and contact role are estimates produced by an AI model from the text in your records. The tool does not query a verified firmographic database, and each lead carries a confidence score so you can judge how much to trust it.</p>
+<h3>Where does my lead data go?</h3>
+<p>Company names, domains, contact names and notes are sent to Google's Gemini API using your key. The tool itself does not store your data. Review Google's terms for your tier before processing personal data.</p>
+<h3>How many leads can I process at once?</h3>
+<p>Up to 500 records per call. The server works through them in batches of 20, retries on rate-limit and server errors, and returns partial results if one batch fails.</p>
+<h3>Can I use it for client work or resell it?</h3>
+<p>The license allows use in your own business, including client work, and inside products and services you sell. You may not resell, redistribute or publicly share the package itself, original or modified.</p>
+<h3>Can I change how leads are classified?</h3>
+<p>Yes. The classification prompt is a plain text file at prompts/enrich.txt, and the server reads it on each run, so you can edit it. You can also switch the Gemini model by setting the GEMINI_MODEL environment variable.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>MCP Server</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
