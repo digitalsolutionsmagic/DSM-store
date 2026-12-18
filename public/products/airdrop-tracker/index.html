@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You get a ZIP archive with a blank Excel workbook, a demo copy filled with invented examples, the printable checklist pages in US Letter and A4, and a two-page Quick Start PDF."}},{"@type":"Question","name":"Does it work in Google Sheets?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. The Quick Start says formulas, drop-downs and colours carry over. Excel 2016 or newer and Excel for the web also work."}},{"@type":"Question","name":"Does it find airdrops or tell me which ones are worth joining?","acceptedAnswer":{"@type":"Answer","text":"No. It is a record-keeping tool. You decide which projects to follow and enter them yourself, and it never predicts or promises any airdrop or return."}},{"@type":"Question","name":"Do I have to enter my seed phrase or wallet address?","acceptedAnswer":{"@type":"Answer","text":"Never enter a seed phrase or private key. The WALLETS sheet only needs a nickname, and a public address is optional."}},{"@type":"Question","name":"How many projects, tasks and claims can I track?","acceptedAnswer":{"@type":"Answer","text":"The workbook holds 60 projects, 300 tasks, 300 cost entries, 150 claims and 30 wallets. The Quick Start explains how to add more rows and copy the formulas down."}},{"@type":"Question","name":"Can I change the drop-down options?","acceptedAnswer":{"@type":"Answer","text":"Yes. The networks, airdrop types, statuses, cost types and task types live on the LISTS sheet, and you can edit them to suit the projects you follow."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,58 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>Dashboard with live totals and charts</li><li>Task due dates with overdue flags</li><li>Gas, bridge and swap cost log</li><li>Claim log with net result and ROI per project</li><li>Printable checklist, US Letter + A4</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Wallets.</strong> Give each wallet a nickname such as W01. A public address is optional, and the workbook repeats that you should never type a seed phrase or private key.</li>
+    <li><strong>Airdrops.</strong> Add one row per project, then pick its network, type, status and snapshot or deadline date from the drop-down lists.</li>
+    <li><strong>Tasks.</strong> List each action you plan to take, such as a bridge, swap, mint or vote, with a due date. Mark it Done and paste the transaction link as proof.</li>
+    <li><strong>Costs and claims.</strong> Log every gas, bridge or swap fee in USD. Log any tokens you receive with the quantity and the price at receipt.</li>
+    <li><strong>Dashboard.</strong> Read your totals, overdue tasks and net result. There is nothing to type on that sheet.</li>
+  </ol>
+  <p>Colour tells you where to type: cream cells are for your entries, grey cells calculate by themselves, and blue cells are column headers. The same five steps appear on a two-page Quick Start PDF inside the download.</p>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>You receive one ZIP archive with five files:</p>
+  <ul class="feat">
+    <li><strong>DSM_Airdrop_Tracker_Kit_Blank.xlsx</strong> is the clean workbook you start with.</li>
+    <li><strong>DSM_Airdrop_Tracker_Kit_Demo.xlsx</strong> is the same workbook filled with invented example projects, so you can see how the sheets connect before you enter your own data.</li>
+    <li><strong>DSM_Airdrop_Checklist_Letter.pdf</strong> and <strong>DSM_Airdrop_Checklist_A4.pdf</strong> are the same five printable pages in US Letter and A4: a safety checklist, a project research sheet, a weekly task planner, a cost and claim log, and a wallet and approvals review.</li>
+    <li><strong>DSM_Airdrop_Quick_Start.pdf</strong> is a two-page guide with the setup steps, tips and safety rules.</li>
+  </ul>
+  <p>The workbook has nine sheets: START HERE, DASHBOARD, AIRDROPS, TASKS, COSTS, CLAIMS, WALLETS, CHECKLIST and LISTS. Capacity is 60 projects, 300 tasks, 300 cost entries, 150 claims and 30 wallets. If you need more room, the Quick Start explains how to insert rows and copy the formulas down.</p>
+
+  <h2>A closer look</h2>
+  <h3>The dashboard</h3>
+  <p>The top of the dashboard shows how many airdrops you track, how many are active or waiting for a snapshot, how many are claimable now and how many wallets are in use. Below that you see open tasks, overdue tasks and tasks due within seven days, then total spent, value received, net result and ROI (net result divided by what you spent). Two tables count airdrops by status and costs by type, and two bar charts sit alongside them.</p>
+  <h3>Tasks and deadlines</h3>
+  <p>Each task has a project, a wallet, a task type, a description, a due date, a status, a done date and a proof field for the transaction link. A Flag column shows OVERDUE or Due soon, which means within seven days. On the AIRDROPS sheet the Days left column turns red when a snapshot or deadline is within a week.</p>
+  <h3>Costs, claims and net result</h3>
+  <p>COSTS records the date, project, wallet, cost type (gas, bridge fee, swap fee, mint cost, protocol fee or other), amount in USD and a transaction link or note. CLAIMS records the token, quantity and price at receipt, calculates value as quantity times price, and has Sold? and Sale proceeds columns. AIRDROPS then adds up spend and value received for each project and shows its net result and ROI. You type the prices yourself, so the numbers reflect what you recorded at the time.</p>
+  <h3>The safety checklist</h3>
+  <p>The CHECKLIST sheet holds 14 checks in four groups: before you connect a wallet, before you spend money, before you claim, and after you receive tokens. Each check has a Yes, No or N/A drop-down and a short note on why it matters, for example confirming that a claim was announced on at least two official channels. The Project Research Sheet in the PDF adds a short red-flag list, such as a site that asks for a seed phrase or contacts you first by direct message.</p>
+  <p>The drop-down lists cover 12 networks (Ethereum, Base, Arbitrum, Optimism, Polygon, Solana, BNB Chain, Avalanche, zkSync, Linea, Scroll and Other), six airdrop types and seven statuses. You can edit all of them on the LISTS sheet.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Crypto users who want one place to log airdrop projects, wallets, tasks, costs and claims.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not find airdrops, rank them or tell you which projects to join. You choose what to follow and enter it yourself.</li>
+    <li>It does not connect to a wallet, an exchange or a blockchain, and it does not pull market prices. Every figure is typed in by you.</li>
+    <li>It does not predict or promise any airdrop or return. Airdrops are never guaranteed, and many projects reward few wallets or none.</li>
+    <li>It is not financial, investment, legal or tax advice. It helps you keep records, and you should check your local tax rules or ask a qualified professional.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You get a ZIP archive with a blank Excel workbook, a demo copy filled with invented examples, the printable checklist pages in US Letter and A4, and a two-page Quick Start PDF.</p>
+<h3>Does it work in Google Sheets?</h3>
+<p>Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. The Quick Start says formulas, drop-downs and colours carry over. Excel 2016 or newer and Excel for the web also work.</p>
+<h3>Does it find airdrops or tell me which ones are worth joining?</h3>
+<p>No. It is a record-keeping tool. You decide which projects to follow and enter them yourself, and it never predicts or promises any airdrop or return.</p>
+<h3>Do I have to enter my seed phrase or wallet address?</h3>
+<p>Never enter a seed phrase or private key. The WALLETS sheet only needs a nickname, and a public address is optional.</p>
+<h3>How many projects, tasks and claims can I track?</h3>
+<p>The workbook holds 60 projects, 300 tasks, 300 cost entries, 150 claims and 30 wallets. The Quick Start explains how to add more rows and copy the formulas down.</p>
+<h3>Can I change the drop-down options?</h3>
+<p>Yes. The networks, airdrop types, statuses, cost types and task types live on the LISTS sheet, and you can edit them to suit the projects you follow.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Excel + PDF Kit</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
