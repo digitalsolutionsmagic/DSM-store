@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You get a ZIP with the skill file (SKILL.md), four reference guides, a Python helper script for cleaning lead lists, example files, offline tests, the license and a thank-you PDF."}},{"@type":"Question","name":"Do I need to run code to use it?","acceptedAnswer":{"@type":"Answer","text":"No. The helper script is optional and needs only Python 3.8 or newer with no extra packages. If you cannot run scripts, the skill applies the same cleanup rules by hand."}},{"@type":"Question","name":"Where does it work?","acceptedAnswer":{"@type":"Answer","text":"In Claude Code you copy the folder into your skills directory. In the Claude app you upload it as a skill if your plan supports that, or paste SKILL.md into a Project's instructions. You can also attach SKILL.md and your lead file to a chat."}},{"@type":"Question","name":"Will it send emails or make up details about my leads?","acceptedAnswer":{"@type":"Answer","text":"It never sends anything and only drafts. It personalizes using facts from each lead's own row, and a row with little data gets a plain, short email marked as low personalization."}},{"@type":"Question","name":"Does it check that email addresses are real?","acceptedAnswer":{"@type":"Answer","text":"No. The helper flags invalid formats, role-based addresses such as info@ and free providers such as Gmail, but it does not verify that an address exists."}},{"@type":"Question","name":"Can I use it for client work or resell it?","acceptedAnswer":{"@type":"Answer","text":"The license allows use in your own business, including client work, and inside products and services you sell. You may not resell, redistribute or publicly share the package itself."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,61 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>Claude Skill instructions &amp; guides</li><li>Lead list cleaner script (Python)</li><li>Compliance checklist included</li><li>No fake familiarity or made-up facts</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Install the skill.</strong> In Claude Code, copy the folder to <code>~/.claude/skills/cold-email-personalizer/</code>. In the Claude app, upload it as a skill if your plan supports custom skills. If it does not, paste the contents of <code>SKILL.md</code> into a Project&rsquo;s instructions and upload the reference files to that Project. You can also attach <code>SKILL.md</code> and your lead file to a chat and ask Claude to follow the instructions.</li>
+    <li><strong>Put your leads in a CSV.</strong> The sample file uses the columns company_name, domain, contact_name, email, title and notes.</li>
+    <li><strong>Optionally clean the list.</strong> Run <code>python3 scripts/prepare_leads.py leads.csv -o prepared.json</code>. It needs Python 3.8 or newer and no extra packages.</li>
+    <li><strong>Tell Claude who you are.</strong> Give your name, your company and one sentence on what you help whom with. Claude asks once for anything missing, such as a call to action, your tone and a footer.</li>
+    <li><strong>Review, edit and send yourself.</strong> The skill only drafts. You check every email and send it from your own email tool.</li>
+  </ol>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>The ZIP contains a folder called cold-email-personalizer, version 1.0.0:</p>
+  <ul class="feat">
+    <li><strong>SKILL.md</strong>: the skill itself, the instructions Claude follows.</li>
+    <li><strong>references/</strong>: four short guides covering the first email, follow-ups, subject lines and a compliance checklist.</li>
+    <li><strong>scripts/prepare_leads.py</strong>: the Python helper that cleans and checks a CSV or JSON lead list. It uses no AI and no network.</li>
+    <li><strong>examples/</strong>: a sample lead CSV, the prepared JSON the helper produces from it, and an illustrative example of the drafts.</li>
+    <li><strong>test/</strong>: offline tests for the helper, run with <code>python3 -m unittest discover -s test</code>.</li>
+    <li><strong>README.md, LICENSE and a thank-you PDF</strong> with a link back to the store.</li>
+  </ul>
+
+  <h2>A closer look</h2>
+  <h3>The one rule: only facts from the row</h3>
+  <p>The skill personalizes using only what appears in a lead&rsquo;s own row: company, role, industry, size and notes. It is told never to invent a fact, a number, a recent event, a mutual connection or a compliment, and never to say it visited a website or read a post unless that fact is in the row. A row with little data gets a plain, honest, short email marked as low personalization.</p>
+  <h3>What each lead gets</h3>
+  <p>For every lead Claude drafts three subject line options of fewer than seven words, a first email of 50 to 90 words with one idea and one ask, a follow-up for about day 3 of 30 to 60 words, and a final follow-up for about day 7 of 25 to 50 words that gives an easy way out. Each draft also lists which row fields it used and any flags to check, and the run ends with a count of drafted and skipped leads.</p>
+  <h3>Personalization levels</h3>
+  <p>High means the row has a role plus an industry or notes, so the email can mention the role or the note naturally. Medium means company plus industry or size, mentioned softly. Low means only a company name, which produces a plain email with no pretend familiarity.</p>
+  <h3>The helper script</h3>
+  <p>The script maps common column names, normalizes domains, fixes names typed in all capitals or all lowercase, and removes legal suffixes such as Inc, Ltd, LLC and GmbH. It flags invalid email addresses, role-based addresses such as info@ and sales@, and free providers such as Gmail and Yahoo. It removes duplicates, either the same email or the same person at the same company, merges blank fields, and rejects rows with no company and no domain. Each lead is marked <code>ready</code> or <code>needs_review</code> and rated high, medium or low for personalization. If you cannot run scripts, the skill applies the same rules by hand.</p>
+  <h3>Compliance reminders</h3>
+  <p>The compliance checklist is a set of general reminders, not legal advice. It covers a real sender name and address, a working way to opt out, a business identity and postal address in the footer where local rules ask for it, honoring opt-outs, checking business-to-business and data-protection rules for recipients in the EU or UK, using a lawful source for your list, and keeping sending volume modest. It also includes a suggested footer.</p>
+  <h3>Works with the Lead Enrichment pack</h3>
+  <p>The list can come from our <a href="/products/lead-enrichment/">Lead Enrichment &amp; Cleanup</a> server. Its fields, such as inferred industry, size band and key contact role, are AI estimates, so the skill words them softly instead of stating them as facts.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Freelancers, agencies and sales reps who send outreach emails and want Claude to draft them from a lead list.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not send, schedule or store any email. It only drafts, and you review and send from your own tool.</li>
+    <li>It does not verify that an email address exists, look up information about people or companies, or find contact details. The script only checks how an address is formatted and flags risky types.</li>
+    <li>It does not promise replies or results. Drafts are AI-generated, and the skill will not claim results or numbers you did not provide.</li>
+    <li>It is not legal advice. Cold email rules differ by country, and you are responsible for checking facts, tone and compliance before you send.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You get a ZIP with the skill file (SKILL.md), four reference guides, a Python helper script for cleaning lead lists, example files, offline tests, the license and a thank-you PDF.</p>
+<h3>Do I need to run code to use it?</h3>
+<p>No. The helper script is optional and needs only Python 3.8 or newer with no extra packages. If you cannot run scripts, the skill applies the same cleanup rules by hand.</p>
+<h3>Where does it work?</h3>
+<p>In Claude Code you copy the folder into your skills directory. In the Claude app you upload it as a skill if your plan supports that, or paste SKILL.md into a Project's instructions. You can also attach SKILL.md and your lead file to a chat.</p>
+<h3>Will it send emails or make up details about my leads?</h3>
+<p>It never sends anything and only drafts. It personalizes using facts from each lead's own row, and a row with little data gets a plain, short email marked as low personalization.</p>
+<h3>Does it check that email addresses are real?</h3>
+<p>No. The helper flags invalid formats, role-based addresses such as info@ and free providers such as Gmail, but it does not verify that an address exists.</p>
+<h3>Can I use it for client work or resell it?</h3>
+<p>The license allows use in your own business, including client work, and inside products and services you sell. You may not resell, redistribute or publicly share the package itself.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Claude Skill</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
