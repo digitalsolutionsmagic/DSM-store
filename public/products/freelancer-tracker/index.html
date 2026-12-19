@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You get one Excel workbook (.xlsx) with five sheets: Start Here, Dashboard, Settings, Income and Expenses."}},{"@type":"Question","name":"Does it work in Google Sheets?","acceptedAnswer":{"@type":"Answer","text":"You can upload the .xlsx file to Google Drive and open it in Google Sheets. The Start Here sheet recommends reviewing the formatting and formulas after the import."}},{"@type":"Question","name":"How many entries can I record?","acceptedAnswer":{"@type":"Answer","text":"Income and Expenses each support up to 500 entries, in rows 5 to 504."}},{"@type":"Question","name":"Does it calculate my taxes?","acceptedAnswer":{"@type":"Answer","text":"No. It shows a planning estimate equal to paid income minus deductible expenses, multiplied by the rate you set. The default 25% is an example, and the workbook says you should confirm treatment and rates with a qualified professional."}},{"@type":"Question","name":"Can I use a different currency or change the categories?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set the currency code on the Settings sheet and use Format Cells to switch the display, for example to EUR or GBP. Income and expense category names can be edited freely."}},{"@type":"Question","name":"What is the EXAMPLE row?","acceptedAnswer":{"@type":"Answer","text":"The first row on the Income and Expenses sheets is a sample entry labeled EXAMPLE. Replace it with your own entry before you start."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,57 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>Settings, Income, Expenses and Dashboard tabs</li><li>Paid vs pending income, up to 500 rows</li><li>Built for Excel; can also be opened in Google Sheets</li><li>Quick-start guide included</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Settings.</strong> Enter your business name, the tax year, an estimated tax rate and a currency code in the yellow cells.</li>
+    <li><strong>Income.</strong> Log each invoice or payment with its date, client, description, category and amount, and set the status to Paid or Pending. The first row is labeled EXAMPLE, so replace it with your own entry.</li>
+    <li><strong>Expenses.</strong> Record the date, vendor, description, category and amount, then choose Yes or No for tax deductible according to your own records.</li>
+    <li><strong>Dashboard.</strong> Review monthly totals, the estimated tax set-aside, pending invoices and spending by category.</li>
+  </ol>
+  <p>Yellow cells are settings you can change, white table rows are your entries, and everything else is formulas that you should leave alone.</p>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>You receive one Excel workbook, Freelancer_Finance_Tracker_Pro.xlsx, with five sheets:</p>
+  <ul class="feat">
+    <li><strong>Start Here</strong>: a short guide with the steps, a colour guide and tips on currency, capacity and Google Sheets.</li>
+    <li><strong>Dashboard</strong>: totals, a month-by-month table, expenses by category and a bar chart.</li>
+    <li><strong>Settings</strong>: business name, tax year, estimated tax rate, currency code and your category lists.</li>
+    <li><strong>Income</strong> and <strong>Expenses</strong>: one table each, with room for 500 entries (rows 5 to 504).</li>
+  </ul>
+
+  <h2>A closer look</h2>
+  <h3>The dashboard</h3>
+  <p>The top of the dashboard shows total paid income, total expenses, net profit, pending invoices, an estimated tax set-aside and your profit margin. Below that, a table runs from January to December of the tax year with paid income, expenses, net profit, deductible expenses and the tax set-aside for each month. A second table lists expenses by category with the amount and the share of the total, and a bar chart compares income and expenses by month. The figures follow the tax year you set on the Settings sheet.</p>
+  <h3>Paid and pending income</h3>
+  <p>Each income entry has a status of Paid or Pending. Only paid entries count toward income, net profit and the monthly table, while pending entries appear separately as pending invoices, so unpaid work does not inflate your results.</p>
+  <h3>The tax set-aside estimate</h3>
+  <p>The estimate is the larger of zero and paid income minus deductible expenses, multiplied by the tax rate you enter. The default rate of 25% is an example planning assumption, so change it to fit your situation. The workbook does not calculate your actual tax liability.</p>
+  <h3>Categories and currency</h3>
+  <p>The Settings sheet lists six income categories (Services, Products, Retainers, Consulting, Royalties and Other) and ten expense categories (Software, Marketing, Equipment, Office, Travel, Education, Professional fees, Insurance, Phone &amp; Internet and Other). You can rename them freely, and the drop-down lists and dashboard follow your changes. Amounts are shown without a fixed currency symbol, so you can set your own currency code and use Format Cells to switch to EUR, GBP or another currency.</p>
+  <h3>Excel and Google Sheets</h3>
+  <p>The tracker is built as an .xlsx file for Excel. You can upload it to Google Drive and open it in Google Sheets, but review the formatting and formulas after the import.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Freelancers who want a simple income, expense and net profit view in Excel or Google Sheets.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not create or send invoices, and it does not connect to a bank or payment account. You type each entry in yourself.</li>
+    <li>It does not calculate your actual tax liability. The set-aside figure is a planning estimate, and the workbook is not financial, tax or legal advice.</li>
+    <li>It does not convert between currencies. The workbook uses one currency code that you choose on the Settings sheet.</li>
+    <li>It holds up to 500 income entries and 500 expense entries. A heavier bookkeeping load needs accounting software.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You get one Excel workbook (.xlsx) with five sheets: Start Here, Dashboard, Settings, Income and Expenses.</p>
+<h3>Does it work in Google Sheets?</h3>
+<p>You can upload the .xlsx file to Google Drive and open it in Google Sheets. The Start Here sheet recommends reviewing the formatting and formulas after the import.</p>
+<h3>How many entries can I record?</h3>
+<p>Income and Expenses each support up to 500 entries, in rows 5 to 504.</p>
+<h3>Does it calculate my taxes?</h3>
+<p>No. It shows a planning estimate equal to paid income minus deductible expenses, multiplied by the rate you set. The default 25% is an example, and the workbook says you should confirm treatment and rates with a qualified professional.</p>
+<h3>Can I use a different currency or change the categories?</h3>
+<p>Yes. Set the currency code on the Settings sheet and use Format Cells to switch the display, for example to EUR or GBP. Income and expense category names can be edited freely.</p>
+<h3>What is the EXAMPLE row?</h3>
+<p>The first row on the Income and Expenses sheets is a sample entry labeled EXAMPLE. Replace it with your own entry before you start.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Excel Template</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
