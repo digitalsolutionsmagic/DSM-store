@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You get a ZIP with a blank Excel workbook, a demo workbook filled with fictional sample data and a five-page Quick Start PDF."}},{"@type":"Question","name":"Does it connect to my bank or send reminders automatically?","acceptedAnswer":{"@type":"Answer","text":"No. It is a manual planning tool. It does not connect to a bank account, send reminders, create invoices or collect payments."}},{"@type":"Question","name":"How does the forecast show a problem?","acceptedAnswer":{"@type":"Answer","text":"Each of the 13 weeks gets a status. OK means projected closing cash is at or above your minimum buffer, BELOW BUFFER means it is positive but under the buffer, and NEGATIVE means it falls below zero. These flags are based only on your inputs."}},{"@type":"Question","name":"How many invoices can I track?","acceptedAnswer":{"@type":"Answer","text":"The invoice tracker has 200 rows. Each row calculates the balance due and the days overdue for you."}},{"@type":"Question","name":"Do the follow-up emails go out automatically?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook includes eight editable email templates with bracketed fields. You copy them, fill in the details, verify the invoice and terms, and send them from your own email."}},{"@type":"Question","name":"Does it work in Google Sheets?","acceptedAnswer":{"@type":"Answer","text":"You can import the workbook into Google Sheets or another spreadsheet app. The guide advises you to check that formulas, date formats and conditional formatting still work as expected after the import."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,57 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>200-row invoice tracker with automatic balances</li><li>13-week cash forecast with buffer warnings</li><li>8 editable payment follow-up emails</li><li>Blank and demo workbooks plus a quick-start PDF</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Start Here.</strong> Enter your business name, a forecast start date, your actual opening cash, a minimum cash buffer and a currency code.</li>
+    <li><strong>Invoice Tracker.</strong> Add each open invoice once, with its issue date, due date, total amount, amount already paid and status. The balance due and the days overdue calculate by themselves.</li>
+    <li><strong>13-Week Forecast.</strong> Enter expected receipts and outflows in the blue input cells, using the week in which cash is expected to arrive or leave rather than the invoice date.</li>
+    <li><strong>Dashboard.</strong> Review the overdue amounts and the lowest projected closing cash, and look into any week marked BELOW BUFFER or NEGATIVE.</li>
+    <li><strong>Weekly Review.</strong> Reconcile the prior week to your actual cash, replace estimates with actual figures and roll the plan forward.</li>
+  </ol>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>You receive one ZIP archive with three files:</p>
+  <ul class="feat">
+    <li><strong>DSM_Get_Paid_Cash_Visibility_Kit_Blank.xlsx</strong> is the clean workbook for your own data.</li>
+    <li><strong>DSM_Get_Paid_Cash_Visibility_Kit_Demo.xlsx</strong> is a separate copy filled with fictional sample data, so you can see how the formulas behave before you start.</li>
+    <li><strong>DSM_Get_Paid_Cash_Visibility_Quick_Start.pdf</strong> is a five-page guide with the setup steps, how to read the forecast, the eight email templates and the product limits.</li>
+  </ul>
+  <p>The workbook has six sheets: START HERE, DASHBOARD, 13-WEEK FORECAST, INVOICE TRACKER, FOLLOW-UP SCRIPTS and WEEKLY REVIEW.</p>
+
+  <h2>A closer look</h2>
+  <h3>The invoice tracker</h3>
+  <p>The tracker has room for 200 invoices. Each row records an invoice ID, the client or company, a contact email, the issue date, the due date, the invoice amount, the amount paid, the balance due, a status, the days overdue, the date of the last reminder, the next follow-up date and notes. The status is chosen from four options: Unpaid, Part-paid, Paid and Disputed. A paid invoice shows zero days overdue.</p>
+  <h3>The 13-week forecast</h3>
+  <p>The forecast covers 13 weeks starting on the date you choose. Each week has columns for customer receipts and other inflows, and for payroll or contractors, rent or utilities, suppliers or operating costs, and tax, debt or other outflows. The workbook adds up the outflows, works out the net movement and carries each week&rsquo;s closing cash forward as the next week&rsquo;s opening cash. A status column then shows OK when closing cash is at or above your buffer, BELOW BUFFER when it is positive but under your buffer, and NEGATIVE when it falls below zero.</p>
+  <h3>The dashboard</h3>
+  <p>The dashboard summarizes six figures: opening cash, the outstanding invoice balance, the overdue invoice balance, the overdue invoice count, the lowest projected closing cash and the number of weeks below your minimum buffer. It only reflects what you have entered, and a blank forecast can show zero or incomplete results.</p>
+  <h3>Eight follow-up email templates</h3>
+  <p>The FOLLOW-UP SCRIPTS sheet gives a subject line, an editable email and a note on when to use each of eight stages: before the due date, due today, 1 to 7 days overdue, 8 to 14 days overdue, 15 or more days overdue, a payment plan, an invoice query and payment received. The templates use bracketed fields such as the client name, invoice number, amount and due date, and the sheet reminds you to verify every detail before sending. For a disputed invoice, the guide says to investigate the issue instead of treating it as an ordinary overdue balance.</p>
+  <h3>The 15-minute weekly review</h3>
+  <p>The WEEKLY REVIEW sheet is a seven-step checklist with Yes or No drop-downs. It asks you to reconcile opening cash to your actual bank balance, update each invoice, check expected receipts against confirmed payment dates, enter upcoming payroll, rent, supplier, tax and debt payments, review any BELOW BUFFER or NEGATIVE week, choose a practical action, and record the decision and its owner.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Freelancers and small businesses that chase unpaid invoices and want to spot cash gaps early.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not connect to your bank, send reminders, create invoices or collect payments. It is a manual planning tool, and you copy and send the emails yourself.</li>
+    <li>It does not predict payments or guarantee them. The OK, BELOW BUFFER and NEGATIVE flags only reflect the numbers you entered, and an unpaid invoice is not cash until it is received.</li>
+    <li>It does not calculate tax, statutory late fees, interest, payroll liabilities or legal collection rights, because those rules vary by place and contract.</li>
+    <li>It is not accounting, tax, legal, lending or financial advice. You are responsible for checking your data, formulas, contract terms and local requirements.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You get a ZIP with a blank Excel workbook, a demo workbook filled with fictional sample data and a five-page Quick Start PDF.</p>
+<h3>Does it connect to my bank or send reminders automatically?</h3>
+<p>No. It is a manual planning tool. It does not connect to a bank account, send reminders, create invoices or collect payments.</p>
+<h3>How does the forecast show a problem?</h3>
+<p>Each of the 13 weeks gets a status. OK means projected closing cash is at or above your minimum buffer, BELOW BUFFER means it is positive but under the buffer, and NEGATIVE means it falls below zero. These flags are based only on your inputs.</p>
+<h3>How many invoices can I track?</h3>
+<p>The invoice tracker has 200 rows. Each row calculates the balance due and the days overdue for you.</p>
+<h3>Do the follow-up emails go out automatically?</h3>
+<p>No. The workbook includes eight editable email templates with bracketed fields. You copy them, fill in the details, verify the invoice and terms, and send them from your own email.</p>
+<h3>Does it work in Google Sheets?</h3>
+<p>You can import the workbook into Google Sheets or another spreadsheet app. The guide advises you to check that formulas, date formats and conditional formatting still work as expected after the import.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Excel Template</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
