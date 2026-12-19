@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You download a one-page access guide as a PDF. It contains a link to the Agency OS template in Notion, which you open and duplicate into your own workspace."}},{"@type":"Question","name":"Do I need a paid Notion plan?","acceptedAnswer":{"@type":"Answer","text":"No. The access guide says a free Notion account is enough. Sign in to Notion before you open the link so that the Duplicate button appears."}},{"@type":"Question","name":"Which databases are included and how do they connect?","acceptedAnswer":{"@type":"Answer","text":"Five databases: Clients, Projects, Tasks, Invoices and Content Calendar. Tasks roll up into projects, and projects and invoices roll up into clients. Content Calendar items link to a client and a project."}},{"@type":"Question","name":"Does it come with sample data?","acceptedAnswer":{"@type":"Answer","text":"Yes. It includes sample data, including four sample clients, so you can see the dashboard working. Delete it when you are ready to add your own."}},{"@type":"Question","name":"Can I customize it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once you have duplicated the template, the copy in your workspace is yours to customize. The one rule is not to rename the properties, because the formulas read them by name."}},{"@type":"Question","name":"Can I share or resell the template?","acceptedAnswer":{"@type":"Answer","text":"No. It is licensed for your own use, so please do not share or resell the link or the template."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,57 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>5 connected databases and a ready dashboard</li><li>Progress bars and deadline alerts that update on their own</li><li>Billed, collected and outstanding amounts per client</li><li>Sample data and a setup checklist</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Get the template link.</strong> After payment you download a one-page access guide (a PDF) that links to the Agency OS template in Notion.</li>
+    <li><strong>Sign in and duplicate.</strong> Open the link and sign in to Notion first, so the Duplicate button appears. A free Notion account is enough. Click Duplicate at the top right and choose the workspace where you want Agency OS. This copies the whole template, including all databases.</li>
+    <li><strong>Follow the Start Here page.</strong> It walks you through a short setup checklist and shows how clients, projects, tasks, invoices and content connect.</li>
+    <li><strong>Replace the sample data.</strong> Delete the sample clients and add your own. Progress bars, deadline alerts and billed, collected and outstanding amounts then update on their own.</li>
+  </ol>
+
+  <h2>What&rsquo;s inside the template</h2>
+  <p>The template has three top-level pages, Dashboard, Databases and Start Here, plus five connected databases:</p>
+  <ul class="feat">
+    <li><strong>Clients</strong>: name, status, plan, industry, monthly retainer, contract start and end dates, account manager, primary contact, contact email and website.</li>
+    <li><strong>Projects</strong>: client, service, status, priority, project lead, timeline, budget and a link to the brief.</li>
+    <li><strong>Tasks</strong>: project, status, task type, priority, assignee, due date and an hour estimate.</li>
+    <li><strong>Invoices</strong>: client, project, amount, tax rate, status, issue date, due date, paid date, payment method and an invoice link.</li>
+    <li><strong>Content Calendar</strong>: client, project, channel, format, status, owner, publish date, copy and an attached asset.</li>
+  </ul>
+
+  <h2>A closer look</h2>
+  <h3>The dashboard</h3>
+  <p>The Dashboard page is described as your agency at a glance, and it updates itself as your team works. It has six sections: an agency summary, renewals and alerts, active projects, this week&rsquo;s tasks, invoices to chase and content this week.</p>
+  <h3>Tasks roll up into projects</h3>
+  <p>Each task is linked to a project. The project then calculates its total tasks, done tasks, overdue tasks and hours left, and shows a progress figure, the days left and a schedule health indicator. On the task side, formulas set a due status, an overdue flag, the remaining hours and a done flag.</p>
+  <h3>Projects and invoices roll up into clients</h3>
+  <p>Invoices carry formulas for the billed amount, paid amount, outstanding amount, overdue amount, payment status and days overdue. These roll up to the client, which shows billed, collected, outstanding and overdue amounts, active projects and overdue tasks. Clients also have an account health indicator and a renewal alert driven by the contract end date.</p>
+  <h3>Content linked to the accounts</h3>
+  <p>Every item in the Content Calendar links to a client and a project, so you can see what is in production for each account. A schedule check formula compares the status against the publish date.</p>
+  <h3>The rules that keep the numbers right</h3>
+  <p>The Start Here page lists a few rules. Always set both a start and an end date on a project timeline. Set an invoice to Sent when you send it and to Paid when the money arrives, because Draft and Void invoices never count as billed. Do not rename the properties, because the formulas read them by name. A colour guide explains the statuses: gray is not started, blue is in progress, orange is waiting on someone, green is done and red is overdue or blocked.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Owners of digital marketing agencies who run clients, projects, tasks, invoices and content in Notion.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It is not a standalone app. It lives in Notion, so you need a Notion account to open and use it.</li>
+    <li>It does not create invoice documents, send them to clients or collect payments. Invoices are records with an amount, dates, a status and a field for a link.</li>
+    <li>It does not include a time tracker. Tasks carry an hour estimate, and the template calculates the remaining hours from your data.</li>
+    <li>It is licensed for your own use. You may customize your copy, but you may not share or resell the link or the template.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You download a one-page access guide as a PDF. It contains a link to the Agency OS template in Notion, which you open and duplicate into your own workspace.</p>
+<h3>Do I need a paid Notion plan?</h3>
+<p>No. The access guide says a free Notion account is enough. Sign in to Notion before you open the link so that the Duplicate button appears.</p>
+<h3>Which databases are included and how do they connect?</h3>
+<p>Five databases: Clients, Projects, Tasks, Invoices and Content Calendar. Tasks roll up into projects, and projects and invoices roll up into clients. Content Calendar items link to a client and a project.</p>
+<h3>Does it come with sample data?</h3>
+<p>Yes. It includes sample data, including four sample clients, so you can see the dashboard working. Delete it when you are ready to add your own.</p>
+<h3>Can I customize it?</h3>
+<p>Yes. Once you have duplicated the template, the copy in your workspace is yours to customize. The one rule is not to rename the properties, because the formulas read them by name.</p>
+<h3>Can I share or resell the template?</h3>
+<p>No. It is licensed for your own use, so please do not share or resell the link or the template.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Notion Template</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
