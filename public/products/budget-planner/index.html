@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You get one Excel workbook (.xlsx) with four sheets: Start Here, Budget, Transactions and Settings."}},{"@type":"Question","name":"Does it work in Google Sheets?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Start Here sheet says it works in Microsoft Excel and Google Sheets."}},{"@type":"Question","name":"How does the 50/30/20 rule work in the planner?","acceptedAnswer":{"@type":"Answer","text":"Each category belongs to Needs, Wants or Savings. The workbook compares each group's planned share of your income with the targets on the Settings sheet, which start at 50%, 30% and 20%, and you can change them."}},{"@type":"Question","name":"How many categories and transactions can I use?","acceptedAnswer":{"@type":"Answer","text":"The Budget sheet has 20 category rows, with 15 example categories prefilled. The Transactions sheet has room for 500 entries."}},{"@type":"Question","name":"Can I use a currency other than the dollar?","acceptedAnswer":{"@type":"Answer","text":"Yes. Select the money cells, open Format Cells, choose Currency and pick your symbol, for example euro or pound."}},{"@type":"Question","name":"Do I need to delete the example data first?","acceptedAnswer":{"@type":"Answer","text":"Rows marked EXAMPLE show the expected format, so overwrite or clear them before you start. Do not delete rows inside a table. Clear the contents instead so the formulas keep working."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,58 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>No macros, nothing to install</li><li>Track debt payoff &amp; savings goals</li><li>Auto-calculating charts &amp; summaries</li><li>Mobile &amp; desktop compatible</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Set the month.</strong> On the Budget sheet, choose the month and year at the top and enter your monthly take-home income.</li>
+    <li><strong>Edit the categories.</strong> Change the category list and the planned amounts, and give each category a group: Needs, Wants or Savings.</li>
+    <li><strong>Log your transactions.</strong> On the Transactions sheet, record every expense, and every savings contribution, choosing a category from the drop-down.</li>
+    <li><strong>Compare.</strong> Go back to the Budget sheet. The Actual column fills in for the month you selected, and the group table compares your plan with your 50/30/20 targets.</li>
+  </ol>
+  <p>Yellow cells with blue text are for your own information, and grey cells are formulas that you should not type over.</p>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>You receive one Excel workbook, Monthly_Budget_Planner.xlsx, with four sheets:</p>
+  <ul class="feat">
+    <li><strong>Start Here</strong>: the four steps, a colour key and a short list of good-to-know notes.</li>
+    <li><strong>Budget</strong>: the month selector, your income, the category table, a group summary and a chart.</li>
+    <li><strong>Transactions</strong>: a log with room for 500 entries.</li>
+    <li><strong>Settings</strong>: the target shares for needs, wants and savings.</li>
+  </ul>
+  <p>The workbook works in Microsoft Excel and Google Sheets, and it contains no macros.</p>
+
+  <h2>A closer look</h2>
+  <h3>The category table</h3>
+  <p>The Budget sheet has 20 category rows. Each row shows the category, its group, the planned amount, the actual amount for the selected month, the difference and the percentage of the plan used. Fifteen example categories are prefilled, including rent or mortgage, utilities, groceries, dining out, entertainment, an emergency fund, retirement and investments, and you can rename them or add your own. The Transactions drop-down follows your category list automatically.</p>
+  <h3>The 50/30/20 group summary</h3>
+  <p>A second table adds up the planned and actual amounts for Needs, Wants and Savings and shows each group&rsquo;s planned share of your income next to its target. Needs and Wants are marked On target or Over target, and Savings is marked On target or Below target. A bar chart called Planned vs actual by group puts the three groups side by side.</p>
+  <h3>Targets you can change</h3>
+  <p>The Settings sheet starts with the common 50% needs, 30% wants and 20% savings split, and a check cell shows that the targets add up. The Start Here sheet calls the 50/30/20 split a rule of thumb, not a rule, so you can change the targets to suit your situation.</p>
+  <h3>The transaction log</h3>
+  <p>Each transaction has a date, a description, a category and an amount. The month and year are filled in for you, which is how the Actual column knows which month to count. Row 5 holds an example marked EXAMPLE, so overwrite or clear it before you start.</p>
+  <h3>Currency and tips</h3>
+  <p>The workbook uses the dollar sign by default. To use euros, pounds or another currency, select the money cells, open Format Cells, choose Currency and pick your symbol. The guide also advises that you do not delete rows inside a table. Clear the contents instead, so the formulas keep working.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Anyone who wants a simple spreadsheet budget based on the 50/30/20 rule.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not connect to your bank or import transactions. You enter each one yourself.</li>
+    <li>It does not build debt payoff schedules or calculate interest. Debt payments and savings contributions are simply transactions in the categories you choose.</li>
+    <li>It does not tell you what you should spend. The 50/30/20 split is a common rule of thumb that you can change on the Settings sheet.</li>
+    <li>It is a record-keeping tool only. It is not tax, legal or financial advice.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You get one Excel workbook (.xlsx) with four sheets: Start Here, Budget, Transactions and Settings.</p>
+<h3>Does it work in Google Sheets?</h3>
+<p>Yes. The Start Here sheet says it works in Microsoft Excel and Google Sheets.</p>
+<h3>How does the 50/30/20 rule work in the planner?</h3>
+<p>Each category belongs to Needs, Wants or Savings. The workbook compares each group's planned share of your income with the targets on the Settings sheet, which start at 50%, 30% and 20%, and you can change them.</p>
+<h3>How many categories and transactions can I use?</h3>
+<p>The Budget sheet has 20 category rows, with 15 example categories prefilled. The Transactions sheet has room for 500 entries.</p>
+<h3>Can I use a currency other than the dollar?</h3>
+<p>Yes. Select the money cells, open Format Cells, choose Currency and pick your symbol, for example euro or pound.</p>
+<h3>Do I need to delete the example data first?</h3>
+<p>Rows marked EXAMPLE show the expected format, so overwrite or clear them before you start. Do not delete rows inside a table. Clear the contents instead so the formulas keep working.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Budget Planner</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
