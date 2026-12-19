@@ -52,7 +52,10 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{f
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
 footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}</style>
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}h3{font-family:Poppins,Inter,sans-serif;font-size:16px;color:#0B2669;margin:20px 0 4px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I get after I pay?","acceptedAnswer":{"@type":"Answer","text":"You get one Excel workbook (.xlsx) with six sheets: Dashboard, Sales Log, Expenses, Inventory, Instructions and Lists."}},{"@type":"Question","name":"Does it work in Google Sheets?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upload the .xlsx file to Google Drive, open it with Google Sheets and use File, then Save as Google Sheets. The guide suggests confirming the KPI values after conversion, especially if your Sheets locale uses semicolon formula separators."}},{"@type":"Question","name":"Does it import my orders or update stock for me?","acceptedAnswer":{"@type":"Answer","text":"No. It does not connect to any store platform. You enter orders, expenses and stock counts yourself, and you update stock levels by hand."}},{"@type":"Question","name":"How is profit calculated?","acceptedAnswer":{"@type":"Answer","text":"Net sales are units times unit price, minus the discount, plus shipping charged. Estimated order profit subtracts product cost, shipping cost and platform or payment fees. Estimated net profit then subtracts operating expenses. Only Completed orders count."}},{"@type":"Question","name":"How many orders and expenses can I record?","acceptedAnswer":{"@type":"Answer","text":"The formulas are prefilled down to row 501 on the Sales Log and row 301 on the Expenses and Inventory sheets. You can add more rows by copying formulas and formatting from the row above."}},{"@type":"Question","name":"Do I have to delete the sample data?","acceptedAnswer":{"@type":"Answer","text":"Before you enter real data, clear the input cells of the rows marked Sample row. Do not delete the formula columns, because the dashboard relies on them."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
@@ -71,8 +74,61 @@ footer p{margin:4px 0}footer a{color:#fff}
   </section>
   <h2>What&rsquo;s included</h2>
   <ul class="feat"><li>Net sales, order profit, expenses and net profit for any date range</li><li>Sales log with prefilled formulas, plus an expense tracker</li><li>Inventory sheet with stock value and reorder flags</li><li>Sample data and a quick-start guide</li></ul>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Make your own copy.</strong> The quick-start guide says to upload the .xlsx file to Google Drive and open it with Google Sheets, then use File &rarr; Save as Google Sheets to convert it. Keep the original as a backup. The file also opens directly in Excel.</li>
+    <li><strong>Look at the sample rows.</strong> The workbook includes sample rows marked &ldquo;Sample row&rdquo; in the Notes column of Sales Log, Expenses and Inventory. Before you enter real data, clear the input cells of those rows, and leave the formula columns alone.</li>
+    <li><strong>Record every order.</strong> In Sales Log, enter one row per order or order line with the date, order ID, product, units, unit price, discount, shipping charged, unit cost, shipping cost, platform or payment fees and status.</li>
+    <li><strong>Add expenses and stock.</strong> Log operating costs on the Expenses sheet and one row per SKU on the Inventory sheet.</li>
+    <li><strong>Read the dashboard.</strong> Change the start and end dates to report on any period.</li>
+  </ol>
+
+  <h2>What&rsquo;s inside the download</h2>
+  <p>You receive one Excel workbook, Smart_Business_Toolkit_Pro_Dashboard_v1.1.xlsx, with six sheets:</p>
+  <ul class="feat">
+    <li><strong>Dashboard</strong>: date-range KPI cards, a monthly performance table and a chart.</li>
+    <li><strong>Sales Log</strong>: your orders, with revenue, cost and profit columns already filled with formulas.</li>
+    <li><strong>Expenses</strong>: operating costs, kept separate from the per-order costs in the Sales Log.</li>
+    <li><strong>Inventory</strong>: stock counts with stock value and reorder flags.</li>
+    <li><strong>Instructions</strong>: a twelve-step quick-start guide.</li>
+    <li><strong>Lists</strong>: the options behind the drop-down menus, which you can edit.</li>
+  </ul>
+
+  <h2>A closer look</h2>
+  <h3>The dashboard</h3>
+  <p>Two date cells, Start Date and End Date, control the KPI cards. The first row of cards shows net sales, estimated order profit, operating expenses and estimated net profit. The second row shows completed orders, units sold, average order value and profit margin. A Monthly Performance table lists net sales, estimated order profit and operating expenses for 12 months, starting from the month of your start date, and a bar chart compares monthly net sales with order profit. Set the start date to January 1 to see January to December.</p>
+  <h3>How revenue and profit are calculated</h3>
+  <p>Net sales are units times unit price, minus the discount, plus the shipping you charged. Estimated order profit is net sales minus the product cost (units times unit cost), minus the shipping cost and minus the platform or payment fees. Estimated net profit is estimated order profit minus operating expenses. The guide notes that this is an operational estimate, not tax or accounting advice.</p>
+  <h3>Order status</h3>
+  <p>Each order has a status of Completed, Pending or Cancelled. Dashboard revenue and profit only include Completed orders, so pending and cancelled rows do not inflate your results. The Completed Orders card counts rows, so an order entered on two rows counts twice. Use one row per order if you want an exact order count.</p>
+  <h3>Expenses</h3>
+  <p>The Expenses sheet records the date, category, description, vendor, amount, payment method and notes. Categories include advertising, software, packaging, shipping, office, contractors and refunds, and payment methods include card, cash, bank transfer and digital wallet. You can edit these options on the Lists sheet.</p>
+  <h3>Inventory</h3>
+  <p>The Inventory sheet holds one row per SKU with the product name, category, supplier, unit cost, selling price, stock on hand and reorder level. It calculates the stock value, and its status column shows REORDER when stock is at or below the reorder level and IN STOCK otherwise. You update stock levels yourself after orders or restocking.</p>
+  <h3>Room to grow</h3>
+  <p>The formulas are prefilled down to row 501 on the Sales Log and row 301 on the Expenses and Inventory sheets. To add more rows, copy the formulas and formatting from the row above.</p>
   <h2>Who it&rsquo;s for</h2>
   <p>Online sellers who want clear profit numbers from their orders, expenses and stock.</p>
+  <h2>What it doesn&rsquo;t do</h2>
+  <ul class="feat">
+    <li>It does not connect to a store platform or import orders. You enter each order, expense and stock count yourself.</li>
+    <li>It does not update stock automatically when an order is logged. You change the stock on hand and the reorder level by hand.</li>
+    <li>It does not give exact accounting results. Profit figures are operational estimates, and the guide says they are not tax or accounting advice.</li>
+    <li>It is designed for USD, and numeric cells should hold plain numbers without currency symbols. Do not store payment credentials or full card numbers in the file.</li>
+  </ul>
+  <h2>Frequently asked questions</h2>
+<h3>What do I get after I pay?</h3>
+<p>You get one Excel workbook (.xlsx) with six sheets: Dashboard, Sales Log, Expenses, Inventory, Instructions and Lists.</p>
+<h3>Does it work in Google Sheets?</h3>
+<p>Yes. Upload the .xlsx file to Google Drive, open it with Google Sheets and use File, then Save as Google Sheets. The guide suggests confirming the KPI values after conversion, especially if your Sheets locale uses semicolon formula separators.</p>
+<h3>Does it import my orders or update stock for me?</h3>
+<p>No. It does not connect to any store platform. You enter orders, expenses and stock counts yourself, and you update stock levels by hand.</p>
+<h3>How is profit calculated?</h3>
+<p>Net sales are units times unit price, minus the discount, plus shipping charged. Estimated order profit subtracts product cost, shipping cost and platform or payment fees. Estimated net profit then subtracts operating expenses. Only Completed orders count.</p>
+<h3>How many orders and expenses can I record?</h3>
+<p>The formulas are prefilled down to row 501 on the Sales Log and row 301 on the Expenses and Inventory sheets. You can add more rows by copying formulas and formatting from the row above.</p>
+<h3>Do I have to delete the sample data?</h3>
+<p>Before you enter real data, clear the input cells of the rows marked Sample row. Do not delete the formula columns, because the dashboard relies on them.</p>
   <h2>Product details</h2>
   <dl><dt>Format</dt><dd>Excel / Google Sheets</dd><dt>Delivery</dt><dd>Instant digital download after payment. No physical item is shipped.</dd><dt>Payment</dt><dd>USDC on the Base network</dd></dl>
   <h2>More from DigitalSolutions Horizon</h2>
