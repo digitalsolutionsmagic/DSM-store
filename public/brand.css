@@ -17,3 +17,16 @@ body::after{content:'';position:fixed;inset:0 0 0 auto;width:min(100%,760px);z-i
 .hero{background:transparent}
 .hero::before,.cover::before{content:none}
 @media(max-width:700px){body::after{opacity:.45}}
+
+/* Temporary Mother's Day tribute — automatically restored in 30 minutes */
+:root{--grad:linear-gradient(90deg,#B91C1C,#EF4444)}
+body{background:linear-gradient(135deg,#7F1D1D 0%,#DC2626 48%,#FCA5A5 100%) fixed!important}
+body::after{display:none!important}
+.hero{background:linear-gradient(135deg,#991B1B,#EF4444)!important}
+.hero h1,.sec-head h2{color:#7F1D1D}
+.logo i,.brand i{background:linear-gradient(90deg,#B91C1C,#EF4444);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small,.chips span,.tags span{color:#B91C1C}
+.hx.a,.hx.c{background:linear-gradient(145deg,#B91C1C,#7F1D1D)}
+.hero h1::after{background:linear-gradient(90deg,#FCA5A5,#B91C1C)}
+body::before{content:"❤️  🌹  أحبك أمي  🌹  ❤️";position:fixed;z-index:9998;top:82px;left:50%;transform:translateX(-50%);width:max-content;max-width:94vw;text-align:center;white-space:normal;padding:13px 22px;border:2px solid #FECACA;border-radius:18px;background:rgba(255,255,255,.96);box-shadow:0 8px 30px rgba(127,29,29,.22);color:#B91C1C;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(22px,5vw,38px);font-weight:900;line-height:1.35;letter-spacing:0;pointer-events:none}
+@media(max-width:700px){body::before{top:78px;padding:10px 14px;font-size:clamp(20px,6vw,30px)}}
