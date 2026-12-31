@@ -7,7 +7,7 @@
 <meta name="description" content="Free checker: does a blank or -0- in box 1g of your Form 1099-DA mean zero basis? Answer 5 questions to see what it means and which Form 8949 box (G to K) applies. Runs in your browser.">
 <link rel="canonical" href="https://throbbing-water-9fc1.digitalsolutionsmagic.workers.dev/tools/1099-da-basis-checker/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0B2669">
+<meta name="theme-color" content="#0B1F5C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DigitalSolutions Horizon">
 <meta property="og:title" content="1099-DA Cost Basis Blank or Zero? Free Checker (Form 8949 Box)">
@@ -18,59 +18,60 @@
 <meta name="twitter:title" content="1099-DA Cost Basis Blank or Zero? Free Checker (Form 8949 Box)">
 <meta name="twitter:description" content="Free checker: does a blank or -0- in box 1g of your Form 1099-DA mean zero basis? Answer 5 questions to see what it means and which Form 8949 box (G to K) applies. Runs in your browser.">
 <meta name="twitter:image" content="https://throbbing-water-9fc1.digitalsolutionsmagic.workers.dev/pins/1099-da-cost-basis.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 92,27 92,73 50,96 8,73 8,27' fill='%230B2669'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%2300A3E0'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 92,27 92,73 50,96 8,73 8,27' fill='%230B1F5C'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%232563EB'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "1099-DA Cost Basis Checker", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "url": "https://throbbing-water-9fc1.digitalsolutionsmagic.workers.dev/tools/1099-da-basis-checker/", "description": "Free checker: does a blank or -0- in box 1g of your Form 1099-DA mean zero basis? Answer 5 questions to see what it means and which Form 8949 box (G to K) applies. Runs in your browser.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "DigitalSolutions Horizon"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a blank box 1g on Form 1099-DA mean my cost basis is zero?", "acceptedAnswer": {"@type": "Answer", "text": "No. A blank means the broker is not reporting a basis for that sale, which is expected for noncovered securities. The IRS instructions say to enter -0- in box 1g only if the asset actually had a basis of zero. If basis is missing from the form, you still report the sale and supply your own basis from your records."}}, {"@type": "Question", "name": "What is a noncovered security on a Form 1099-DA?", "acceptedAnswer": {"@type": "Answer", "text": "A digital asset acquired before 2026, transferred into the account from elsewhere, or not held in the broker's custody when you acquired it. Brokers are required to report basis only for covered securities, which are assets acquired after 2025 in an account where the broker provided custodial services and held the asset until disposition. Box 9 is checked for noncovered securities."}}, {"@type": "Question", "name": "What does box 2 on Form 1099-DA mean for Form 8949?", "acceptedAnswer": {"@type": "Answer", "text": "Box 2 is checked when basis is reported to the IRS. In that case a short-term sale goes in Form 8949 box G and a long-term sale in box J. If box 2 is not checked, use box H (short-term) or K (long-term). Sales with no Form 1099-DA or 1099-B use boxes I and L."}}, {"@type": "Question", "name": "The form shows a basis that is wrong. What do I do?", "acceptedAnswer": {"@type": "Answer", "text": "Ask the broker for a corrected form if you can. On Form 8949, if the basis was reported to the IRS (boxes G and J), keep the reported figure in column (e) and correct it in column (g) with code B. If it was not reported (boxes H and K), enter your own correct basis in column (e)."}}, {"@type": "Question", "name": "Is this checker tax advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It explains how the form is laid out, based on the IRS instructions for Forms 1099-DA and 8949. It does not file anything, and it does not know your full situation. Confirm your numbers with a qualified tax professional before you file."}}]}</script>
 <style>*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#13233F;background:linear-gradient(180deg,#fff 0%,#EEF5FD 100%);line-height:1.6}
-a{color:#0B5BD3}
+a{color:#1668C4}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 header.top{padding:16px 0;border-bottom:1px solid #DDE7F5;background:#fff}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-family:Poppins,Inter,sans-serif;font-weight:700;color:#0B2669;text-decoration:none;font-size:18px}
-.brand i{color:#00A3E0;font-style:normal}
+.brand{font-family:Inter,Inter,sans-serif;font-weight:700;color:#0B1F5C;text-decoration:none;font-size:18px}
+.brand i{color:#2563EB;font-style:normal}
 .crumbs{font-size:13px;color:#5B6B86;margin:22px 0 8px}
 .crumbs a{color:#5B6B86}
-h1{font-family:Poppins,Inter,sans-serif;font-size:clamp(24px,5.2vw,36px);line-height:1.2;color:#0B2669;margin:6px 0 14px}
-h2{font-family:Poppins,Inter,sans-serif;font-size:20px;color:#0B2669;margin:32px 0 10px}
+h1{font-family:Inter,Inter,sans-serif;font-size:clamp(24px,5.2vw,36px);line-height:1.2;color:#0B1F5C;margin:6px 0 14px}
+h2{font-family:Inter,Inter,sans-serif;font-size:20px;color:#0B1F5C;margin:32px 0 10px}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
-.tags span{font-size:12px;font-weight:600;background:#E3EEFC;color:#0B2669;border-radius:999px;padding:4px 10px}
+.tags span{font-size:12px;font-weight:600;background:#E3EEFC;color:#0B1F5C;border-radius:999px;padding:4px 10px}
 .lead{font-size:17px;color:#2B3C5C}
 .card{background:#fff;border:1px solid #DDE7F5;border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 6px 24px rgba(11,38,105,.06)}
 .feat{margin:0;padding-left:20px}.feat li{margin:6px 0}
 .buy{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.price{font-family:Poppins,Inter,sans-serif;font-size:30px;font-weight:700;color:#0B2669}
+.price{font-family:Inter,Inter,sans-serif;font-size:30px;font-weight:700;color:#0B1F5C}
 .price span{font-size:14px;font-weight:600;color:#5B6B86}
-.btn-buy{display:inline-block;background:#0B2669;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px}
-.btn-buy:hover{background:#0B5BD3}
+.btn-buy{display:inline-block;background:#0B1F5C;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px}
+.btn-buy:hover{background:#1668C4}
 .btn-buy.off{background:#9AA7BD;pointer-events:none}
 .note{font-size:13px;color:#5B6B86;margin-top:10px}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}dt{font-weight:600}dd{margin:0}
 .more{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px 18px}
 .more a{text-decoration:none}.more a:hover{text-decoration:underline}
-footer{margin-top:44px;padding:26px 0;background:#0B2669;color:#CFE0FA;font-size:14px}
+footer{margin-top:44px;padding:26px 0;background:#0B1F5C;color:#CFE0FA;font-size:14px}
 footer p{margin:4px 0}footer a{color:#fff}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}.shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #DDE7F5;margin:22px 0}details{background:#fff;border:1px solid #DDE7F5;border-radius:12px;padding:12px 16px;margin:10px 0}summary{cursor:pointer;font-weight:600;color:#0B2669}details p{margin:8px 0 2px}.steps{padding-left:20px}.steps li{margin:8px 0}.disc{font-size:13px;color:#5B6B86;border-left:3px solid #00A3E0;padding-left:12px;margin:26px 0}.scroll{overflow-x:auto;background:#fff;border:1px solid #DDE7F5;border-radius:12px;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 10px;border-bottom:1px solid #DDE7F5;text-align:left;vertical-align:top}th{color:#5B6B86;font-size:12px}td.n,th.n{text-align:right;white-space:nowrap}
+@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}.shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #DDE7F5;margin:22px 0}details{background:#fff;border:1px solid #DDE7F5;border-radius:12px;padding:12px 16px;margin:10px 0}summary{cursor:pointer;font-weight:600;color:#0B1F5C}details p{margin:8px 0 2px}.steps{padding-left:20px}.steps li{margin:8px 0}.disc{font-size:13px;color:#5B6B86;border-left:3px solid #2563EB;padding-left:12px;margin:26px 0}.scroll{overflow-x:auto;background:#fff;border:1px solid #DDE7F5;border-radius:12px;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 10px;border-bottom:1px solid #DDE7F5;text-align:left;vertical-align:top}th{color:#5B6B86;font-size:12px}td.n,th.n{text-align:right;white-space:nowrap}
 fieldset{border:1px solid #DDE7F5;border-radius:12px;background:#fff;padding:12px 16px 10px;margin:12px 0}
-legend{font-weight:600;color:#0B2669;float:left;width:100%;padding:0 0 4px;margin:0}.opt legend+label{clear:both}
+legend{font-weight:600;color:#0B1F5C;float:left;width:100%;padding:0 0 4px;margin:0}.opt legend+label{clear:both}
 legend small{font-weight:400;color:#5B6B86}
 .opt label{display:flex;gap:10px;align-items:flex-start;padding:7px 4px;cursor:pointer;line-height:1.4}
 .opt input{margin-top:4px;flex:none;width:18px;height:18px}
 #result{margin-top:18px}
-.res{background:#fff;border:2px solid #0B5BD3;border-radius:16px;padding:20px;box-shadow:0 6px 24px rgba(11,38,105,.08)}
-.res h3{font-family:Poppins,Inter,sans-serif;font-size:17px;color:#0B2669;margin:16px 0 6px}.res h3:first-child{margin-top:0}
+.res{background:#fff;border:2px solid #1668C4;border-radius:16px;padding:20px;box-shadow:0 6px 24px rgba(11,38,105,.08)}
+.res h3{font-family:Inter,Inter,sans-serif;font-size:17px;color:#0B1F5C;margin:16px 0 6px}.res h3:first-child{margin-top:0}
 .res p{margin:6px 0}.res ol{padding-left:20px;margin:6px 0}
-.pill{display:inline-block;background:#0B2669;color:#fff;border-radius:10px;padding:2px 12px;font-weight:700;font-family:Poppins,Inter,sans-serif}
+.pill{display:inline-block;background:#0B1F5C;color:#fff;border-radius:10px;padding:2px 12px;font-weight:700;font-family:Inter,Inter,sans-serif}
 .warn{background:#FFF6E0;border-left:4px solid #E8A100;padding:8px 12px;border-radius:8px}
 .hint{color:#5B6B86;font-size:14px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .cta a{display:inline-block;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:12px}
-.cta .p{background:#0B2669;color:#fff}.cta .s{background:#E3EEFC;color:#0B2669}
-button.reset{background:none;border:0;color:#0B5BD3;text-decoration:underline;cursor:pointer;font:inherit;padding:0;margin-top:6px}
+.cta .p{background:#0B1F5C;color:#fff}.cta .s{background:#E3EEFC;color:#0B1F5C}
+button.reset{background:none;border:0;color:#1668C4;text-decoration:underline;cursor:pointer;font:inherit;padding:0;margin-top:6px}
 </style>
+<link rel="stylesheet" href="/brand.css">
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Digital<i>Solutions</i> Horizon</a><a href="/#products">All products</a></div></header>
