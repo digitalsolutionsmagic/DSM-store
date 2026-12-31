@@ -17,3 +17,7 @@ body::after{content:'';position:fixed;inset:0 0 0 auto;width:min(100%,760px);z-i
 .hero{background:transparent}
 .hero::before,.cover::before{content:none}
 @media(max-width:700px){body::after{opacity:.45}}
+
+/* Temporary family greeting display — restore original brand layer after ten minutes */
+body{background:linear-gradient(145deg,#7f0000 0%,#c40018 48%,#ff334f 100%) fixed!important}
+body::before{content:"🌹❤️🌹  أحلى أم السوس  🌹❤️🌹";position:fixed;z-index:99999;top:18px;left:50%;transform:translateX(-50%);max-width:calc(100vw - 24px);padding:13px 20px;border:2px solid #ffccd3;border-radius:18px;background:rgba(255,255,255,.96);box-shadow:0 8px 28px rgba(80,0,0,.3);color:#b00020;font-family:Inter,system-ui,sans-serif;font-size:clamp(18px,4.5vw,30px);font-weight:900;line-height:1.35;text-align:center;white-space:nowrap}
